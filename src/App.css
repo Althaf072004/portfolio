@@ -1,0 +1,108 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f172a;
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+/* Container spacing fix (optional) */
+.max-w-4xl {
+  padding: 10px;
+}
+
+/* Section Styling (Glass Effect) */
+section {
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect for Sections */
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.3);
+}
+
+/* Headings */
+h1, h2, h3 {
+  letter-spacing: 0.5px;
+}
+
+/* Skill Badges */
+span {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+span:hover {
+  transform: scale(1.1);
+  background-color: #1d4ed8 !important;
+}
+
+/* Project Card */
+.project-card {
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px rgba(250, 204, 21, 0.3);
+}
+
+/* Buttons */
+a {
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+a:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+section {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .text-5xl {
+    font-size: 32px !important;
+  }
+
+  .text-2xl {
+    font-size: 20px !important;
+  }
+
+  .p-6 {
+    padding: 15px !important;
+  }
+}
